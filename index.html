@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorite Artists</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="container my-5">
+        <h1 class="mb-4 text-center text-sm-start">Favorite Artists</h1>  
+        <div class="row align-items-center bg-white p-4 rounded shadow-sm">
+            <div class="col-sm-4 text-center mb-4 mb-sm-0">
+               <img src="images/Music.png" alt="Singer Icon" class="img-fluid" style="max-height: 250px;">
+            </div>
+            <div class="col-sm-8">
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th scope="col">Artists</th>
+                                <th scope="col">Birthday</th>
+                                <th scope="col">Best Songs</th>
+                            </tr>
+                        </thead>
+                        <tbody id="artists-table-body">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
